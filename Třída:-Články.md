@@ -4,6 +4,7 @@ Třída clanky.php slouží k veškeré práci s databázovou tabulkou články.
 
 ### Metody
 
+```php
 
     public static function vse(){
             $sql = "SELECT id_clanek, nazev, cover, datum, obsah,
@@ -12,5 +13,6 @@ Třída clanky.php slouží k veškeré práci s databázovou tabulkou články.
                     ORDER BY datum DESC";
             return self::vybraniDat($sql);
     }
-
+   
+```
 - Výpis veškerých článků z databáze
