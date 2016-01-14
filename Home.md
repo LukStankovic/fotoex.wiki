@@ -1,6 +1,6 @@
 Vítejte na wiki webové aplikace FotoEx
 
-# Důležité odkazy
+## Důležité odkazy
 * **[HLAVNÍ README](#)** - první dokument, který byste si před používáním aplikace měli přečíst.
 
 * **[MŮJ WEB](http://www.stankoviclukas.cz)** - Moje webová stránka
@@ -8,17 +8,17 @@ Vítejte na wiki webové aplikace FotoEx
 
 * **[Školní web](http://www.spseiostrava.cz)** - Webové stránky školy
 
-# Administrace
+## Administrace
 
-# Webová stránka
+## Webová stránka
 
-## Postup objednávky
+### Postup objednávky
 
-## Články
+### Články
 
-# Třídy
+## Třídy
 
-# Databáze
+## Databáze
 
 
 
