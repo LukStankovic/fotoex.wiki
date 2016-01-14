@@ -3,6 +3,7 @@ Třída clanky.php slouží k veškeré práci s databázovou tabulkou články.
 **Umístění:** /php/tridy/clanky.php
 
 ### Metody
+
 `
 public static function vse(){
         $sql = "SELECT id_clanek, nazev, cover, datum, obsah,
