@@ -18,7 +18,7 @@ Vítejte na wiki webové aplikace FotoEx
 
 ## Třídy
 
-* [Články](#) - třída pro veškerou práci s články
+* [Články](Třída:-Články) - třída pro veškerou práci s články
 * Databáze
 * Objednávky
 * Fotky
