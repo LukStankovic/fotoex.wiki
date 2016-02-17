@@ -18,17 +18,17 @@ Vítejte na wiki webové aplikace FotoEx
 
 ## Třídy
 
-* [Články](Třída:-Články) - třída pro veškerou práci s články
-* Databáze
-* Objednávky
-* Fotky
-* Formáty
-* Fotopapíry
-* Materiály
-* Desky
-* Typy
-* Uživatele
-
+* [Databáze](Třída:-Databáze.md) - třída pro práci s databází
+* [Články](Třída:-Články.md) - třída pro veškerou práci s články
+* [Objednávky](Třída:-Objednávky.md) - Třídá pro práci s objednávkami
+* [Fotky](Třída:-Fotky.md) - Třída pro práci s fotkami v objendávkách 
+* [Formáty](Třída:-Formáty.md) - Práce s formáty
+* [Fotopapíry](Třída:-Fotopapíry.md) - Práce s formáty
+* [Materiály](Třída:-Materiály.md) - Práce s formáty
+* [Desky](Třída:-Desky.md) - Práce s formáty
+* [Typy](Třída:-Typy.md) - Práce s formáty
+* [Uživatelé](Třída:-Uživatelé.md) -  Třída pro práci s uživateli
+* [Košík](Třída:-Košík.md) - Košík s fotkami
 
 ## Databáze
 
