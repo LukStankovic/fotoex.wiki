@@ -1,4 +1,7 @@
-Vítejte na wiki webové aplikace FotoEx
+Tato webová aplikace slouží jako maturitní práce. Neslouží ke komerčním účelům a celý obsah webu je smyšlený!
+
+* **[Webová stránka aplikace](http://fotoex.stankoviclukas.cz)** - Ukázka celé aplikace
+
 
 ## Důležité odkazy
 * **[HLAVNÍ README](#)** - první dokument, který byste si před používáním aplikace měli přečíst.
